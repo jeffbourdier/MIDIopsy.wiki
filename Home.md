@@ -1,16 +1,22 @@
-Here's what people are saying about MIDIopsy:
+What are people saying about MIDIopsy?
+<br />
+<br />
 
 > "If I had had MIDIopsy, there's no telling how differently my Fifth Symphony would have turned out."<br />
-> -- Beethoven
+> &nbsp;&nbsp;- Beethoven
+<br />
 
 > "Our songs weren't written with MIDIopsy, but they sure sound like they were."<br />
-> -- Pet Shop Boys
+> &nbsp;&nbsp;- Pet Shop Boys
+<br />
 
 > "I'm not a musician, but if I were, I might consider giving MIDIopsy a shot."<br />
-> -- Bill Gates
+> &nbsp;&nbsp;- Bill Gates
+<br />
 
 > "MIDIopsy?  Never heard of it."<br />
-> -- Paul McCartney
+> &nbsp;&nbsp;- Paul McCartney
+<br />
 
 > "I play guitar, not computer."<br />
-> -- Ted Nugent
+> &nbsp;&nbsp;- Ted Nugent
